@@ -29,7 +29,7 @@ Ekrandaki karakterin rastgele konumlara hareket etmesini sağlamak için biraz k
 ```blocks3
 when flag clicked
 forever
-glide (1) secs to (random position v)
+glide (1) secs to (rastgele konum v)
 ```
 
 --- /task ---

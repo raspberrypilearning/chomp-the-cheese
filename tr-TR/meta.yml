@@ -1,3 +1,4 @@
+---
 title: Peyniri çiğne
 hero_image: images/banner.png
 description: Etrafınızda hareket eden peynirli pufçukları yemenizi gerektiren yüz tanıma tabanlı bir oyun yapın
@@ -6,20 +7,15 @@ listed: true
 copyedit: false
 last_tested: "2024-07-02"
 steps:
-  - 
-    title: Ne yapacaksınız
-  - 
-    title: Projeyi kurun
+  - title: Ne yapacaksınız
+  - title: Projeyi kurun
     completion:
       - engaged
-  - 
-    title: Peyniri hareket ettirin
-  - 
-    title: Peyniri çiğneyin
+  - title: Peyniri hareket ettirin
+  - title: Peyniri çiğneyin
     completion:
       - internal
-  - 
-    title: Meydan Okuma
+  - title: Meydan Okuma
     challenge: true
     completion:
       - external

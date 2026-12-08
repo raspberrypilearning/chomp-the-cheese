@@ -8,15 +8,15 @@
 
 Peynirli pufçukların oyuncunun ağzına değdiği anda çiğnenmesini sağlayın!
 
-\--- task ---
+--- task ---
 
 **Peynirli Pufçukları** karakterinin koduna, karakterin ağza dokunduğunu algılamak için `Yüz Tanıma`{:class="block3extensions"} blok menüsünden bir blok ekleyin:
 
 !['Yüz Algılama' blokları menüsünden yeşil bir 'bu karakter ağza dokunduğunda' bloğu.](images/touches-mouth.png)
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 `Yüz Tanıma`{:class="block3extensions"} bloğunun altına kod blokları ekleyerek, peynirli puf parçalarının ağza temas ettiğinde kaybolmasını sağlayabilirsiniz:
 
@@ -26,11 +26,11 @@ wait (1) seconds
 show
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Yeşil bayrağa tıklayın ve peynirli pufçukları ağzınızla yakalamaya çalışarak eğlenin!
 
-\--- /task ---
+--- /task ---
 

@@ -8,21 +8,21 @@
 
 Peynirli pufçuklarınızın ekranda rastgele hareket etmesini sağlayın.
 
-\--- task ---
+--- task ---
 
 **Kedi** karakterini silin.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Yeni bir karakter ekleyin. Mevcut bir karakter seçebilir, bir resim yükleyebilir veya hatta kendi karakterinizi çizebilirsiniz! **Peynirli Pufçuklar** karakterini seçtik.
 
 !['Bir Karakter Seç' menüsü, 'Bir Karakter Seç' seçeneği vurgulanmış halde.](images/choose-sprite.png)
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task --- 
 
 Ekrandaki karakterin rastgele konumlara hareket etmesini sağlamak için biraz kod ekleyin:
 
@@ -32,11 +32,11 @@ forever
 glide (1) secs to (random position v)
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Test:** Yeşil bayrağa tıklayın ve karakterinizin ekranda rastgele farklı yerlere hareket ettiğini kontrol edin.
 
-\--- /task ---
+--- /task ---
 

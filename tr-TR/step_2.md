@@ -8,7 +8,7 @@
 
 Bu proje, bazı ek özelliklere sahip olan Scratch Lab adlı özel bir deneysel Scratch sürümünü kullanmaktadır.
 
-\--- task ---
+--- task ---
 
 [Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}'ı açın.
 
@@ -16,21 +16,21 @@ Bu proje, bazı ek özelliklere sahip olan Scratch Lab adlı özel bir deneysel 
 
 !['Yüz Algılama'ya işaret eden bir ok bulunan Scratch Lab web sitesi.](images/facial-recognition.png)
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Deneyin** düğmesine tıklayın.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Web kameranızı kullanmak için izin istenirse, **Her ziyarette izin ver** seçeneğine tıklayın.
 
 ![Web kamerasını kullanma izni isteyen ve 'Her ziyarette izin ver' seçeneğine işaret eden bir ok içeren açılır pencere.](images/allow-webcam.png)
 
-\--- /task ---
+--- /task ---
 
 Şimdi özel `Yüz Algılama`{:class="block3extensions"} bloklarına sahip bir Scratch sürümü görmelisiniz. Web kameranızdan gelen görüntü de sahnede gösterilecektir.
 

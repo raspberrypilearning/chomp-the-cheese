@@ -8,30 +8,30 @@
 
 このプロジェクトでは、Scratch Lab と呼ばれる特別な実験版を使用しています。これにはいくつかの機能があります。
 
---- task ---
+\--- task ---
 
-[Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}を開きます。
+[Scratch Lab] (https://lab.scratch.mit.edu/){:target="_blank"}を開きます。
 
 **顔認識**をクリックします。
 
 ![「顔認識」を指す矢印がある Scratch Lab の Web サイト。](images/facial-recognition.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **試してみる** ボタンをクリックします。
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
-ウェブカメラの使用許可を求められた場合は、**毎回許可** をクリックします。
+ウェブカメラの使用許可を求められた場合は、[**毎回許可**] をクリックします。
 
 ![「毎回許可」を指す矢印と Web カメラの使用許可を求めるポップアップ](images/allow-webcam.png)
 
---- /task ---
+\--- /task ---
 
-特別な`顔認識`{:class="block3extensions"}ブロックを使った Scratch のバージョンが表示されるはずです。 ステージにはウェブカメラからの映像も表示されます。
+特別な「顔認識」{:class="block3extensions"}ブロックを使った Scratch のバージョンが表示されるはずです。ステージにはウェブカメラからの映像も表示されます。
 
 ![緑色の「顔認識」ブロックが付いた Scratch ソフトウェアのバージョン。](images/scratch-special.png)

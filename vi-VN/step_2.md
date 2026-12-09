@@ -8,7 +8,7 @@
 
 Dự án này sử dụng phiên bản thử nghiệm đặc biệt của Scratch có tên là Scratch Lab, có một số tính năng bổ sung.
 
---- task ---
+\--- task ---
 
 Mở [Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}.
 
@@ -16,21 +16,21 @@ Nhấp vào **Cảm biến khuôn mặt**.
 
 ![Trang web Scratch Lab có mũi tên chỉ đến 'Cảm biến khuôn mặt'.](images/facial-recognition.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Nhấp vào nút **Dùng thử**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Nếu bạn được yêu cầu cấp quyền sử dụng webcam, hãy nhấp vào **Cho phép mỗi lần truy cập**.
 
 ![Cửa sổ bật lên yêu cầu cấp quyền sử dụng webcam, có mũi tên chỉ đến 'Cho phép trên mỗi lần truy cập'.](images/allow-webcam.png)
 
---- /task ---
+\--- /task ---
 
 Bây giờ bạn sẽ thấy phiên bản Scratch có các khối `Face Sensing`{:class="block3extensions"} đặc biệt. Hình ảnh từ webcam của bạn cũng sẽ được hiển thị trên Stage.
 

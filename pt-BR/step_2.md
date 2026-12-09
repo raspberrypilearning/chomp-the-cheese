@@ -8,7 +8,7 @@
 
 Este projeto usa uma versão experimental especial do Scratch chamada Scratch Lab, que tem alguns recursos extras.
 
---- task ---
+\--- task ---
 
 Abra o [Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}.
 
@@ -16,21 +16,21 @@ Clique em **Detecção Facial**.
 
 ![O site do Scratch Lab com uma seta apontando para 'Detecção facial'.](images/facial-recognition.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Clique no botão **Experimente**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Se for solicitado permissão para usar sua webcam, clique em **Permitir em todas as visitas**.
 
 ![Um pop-up pedindo permissão para usar a webcam, com uma seta apontando para 'Permitir em todas as visitas'.](images/allow-webcam.png)
 
---- /task ---
+\--- /task ---
 
 Agora você deve ver uma versão do Scratch com blocos especiais de `Detecção Facial`{:class="block3extensions"}. A imagem da sua câmera também será exibida no Palco.
 

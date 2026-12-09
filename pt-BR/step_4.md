@@ -8,15 +8,15 @@
 
 Faça os salgadinhos de queijo serem mordidos quando tocarem a boca do jogador!
 
---- task ---
+\--- task ---
 
 No código do ator **Salgadinhos de Queijo**, adicione um bloco `Reconhecimento Facial`{:class="block3extensions"} do menu de blocos para detectar quando o ator tocar uma boca:
 
 ![Um bloco verde 'quando este ator tocar uma boca' do menu de blocos 'Reconhecimento Facial'.](images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Adicione alguns blocos de código sob o bloco `Reconhecimento Facial`{:class="block3extensions"} para fazer os salgadinhos desaparecerem quando tocarem a boca:
 
@@ -26,11 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Clique na bandeira verde e divirta-se tentando pegar os salgadinhos de queijo com a sua boca!
 
---- /task ---
+\--- /task ---
 

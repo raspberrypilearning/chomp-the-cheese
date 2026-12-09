@@ -8,21 +8,21 @@
 
 Lasse deine Käseflips zufällig über den Bildschirm bewegen.
 
---- task ---
+\--- task ---
 
 Lösche die **Katzen**-Figur.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Füge eine neue Figur hinzu. Du kannst eine vorhandene Figur auswählen, ein Bild hochladen oder sogar deine eigene Figur malen! Wir haben die Figur **Cheesy Puffs** (Käseflips) gewählt.
 
 ![Das Menü „Figur wählen“ mit hervorgehobener Option „Figur wählen“.](images/choose-sprite.png)
 
---- /task ---
+\--- /task ---
 
---- task --- 
+\--- task ---
 
 Füge etwas Code hinzu, damit sich die Figur an zufällige Positionen auf dem Bildschirm bewegt:
 
@@ -32,11 +32,11 @@ forever
 glide (1) secs to (random position v)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test:** Klicke auf die grüne Flagge und überprüfe, ob deine Figur sich zufällig auf dem Bildschirm an verschiedene Stellen bewegt.
 
---- /task ---
+\--- /task ---
 

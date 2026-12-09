@@ -8,15 +8,15 @@
 
 Làm cho những chiếc bánh phồng phô mai bị nhai khi chúng chạm vào miệng người chơi!
 
---- task ---
+\--- task ---
 
 Trong đoạn mã cho hình ảnh động **Bánh phồng phô mai**, hãy thêm một khối từ menu khối `Cảm biến khuôn mặt`{:class="block3extensions"} để phát hiện khi hình ảnh động chạm vào miệng:
 
 ![Khối 'khi hình ảnh này chạm vào miệng' màu xanh lá cây từ menu khối 'Cảm biến khuôn mặt'.](images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Thêm một số khối mã bên dưới khối `Cảm biến khuôn mặt`{:class="block3extensions"} để làm cho những cục phô mai biến mất khi chúng chạm vào miệng:
 
@@ -26,11 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Nhấp vào lá cờ xanh và vui vẻ cố gắng bắt những chiếc bánh phồng phô mai bằng miệng nhé!
 
---- /task ---
+\--- /task ---
 

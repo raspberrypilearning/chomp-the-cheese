@@ -8,21 +8,21 @@
 
 Fais bouger tes chipitos au fromage de manière aléatoire sur l'écran.
 
---- task ---
+\--- task ---
 
 Supprime le sprite **chat**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Ajoute un nouveau sprite. Tu peux choisir un sprite existant, importer une image, ou même peindre ton propre sprite ! Nous avons choisi le sprite **Cheesy Puffs**.
 
 ![Le menu "Choisir un sprite", avec l'option "Choisir un sprite" en surbrillance.](images/choose-sprite.png)
 
---- /task ---
+\--- /task ---
 
---- task --- 
+\--- task ---
 
 Ajoute du code pour déplacer le sprite vers des positions aléatoires sur l'écran :
 
@@ -32,10 +32,11 @@ forever
 glide (1) secs to (random position v)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test :** clique sur le drapeau vert et vérifie que ton sprite se déplace aléatoirement sur l'écran à différents endroits.
 
---- /task ---
+\--- /task ---
+

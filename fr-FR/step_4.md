@@ -8,15 +8,15 @@
 
 Fais en sorte que les chipitos au fromage soient mangées lorsqu'elles touchent la bouche du joueur !
 
---- task ---
+\--- task ---
 
 Dans le code du sprite **Cheesy Puffs**, ajoute un bloc `Face Sensing`{:class="block3extensions"} pour détecter quand le sprite touche la bouche :
 
 ![Un bloc vert "when this sprite touches a mouth" dans le menu des blocs "Face Sensing".](images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Ajoute des blocs de code sous le bloc `Face Sensing`{:class="block3extensions"} pour faire disparaître les chipitos au fromage quand elles touchent la bouche :
 
@@ -26,10 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Clique sur le drapeau vert et amuse-toi à essayer d'attraper les chipitos au fromage avec ta bouche !
 
---- /task ---
+\--- /task ---
+

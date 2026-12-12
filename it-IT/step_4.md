@@ -8,15 +8,15 @@
 
 Fai in modo che i puff al formaggio vengano "sgranocchiati" quando toccano la bocca del giocatore!
 
---- task ---
+\--- task ---
 
 Nel codice per lo sprite **Cheesy Puffs**, aggiungi un blocco dal menu dei blocchi `Face Sensing`{:class="block3extensions"} per rilevare quando lo sprite tocca una bocca:
 
-![Un blocco verde 'when this sprite touches a mouth' dal menu dei blocchi 'Face Sensing'](images/touches-mouth.png)
+![Un blocco verde 'when this sprite touches a mouth' dal menu dei blocchi 'Face Sensing'] (images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Aggiungi dei blocchi di codice sotto il blocco `Face Sensing`{:class="block3extensions"} per far sparire i puff al formaggio quando toccano una bocca:
 
@@ -26,10 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Fai clic sulla bandierina verde e divertiti a catturare i puff al formaggio con la bocca!
 
---- /task ---
+\--- /task ---
+

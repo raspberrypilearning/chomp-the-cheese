@@ -1,0 +1,8 @@
+1
+00:00:04,731 --> 00:00:09,291
+Use a face sensing block to detect when the cheesy puffs touch your mouth.
+
+2
+00:00:09,624 --> 00:00:15,000
+Gdy to nastąpi, ukryj je, odczekaj chwilę, a następnie pokaż je ponownie, aby ponownie uruchomić grę.
+

@@ -1,21 +1,25 @@
----
 title: チーズを噛む
 hero_image: images/banner.png
-description: あなたの周りを動くチーズ パフを食べる顔認識ゲームを作ります
+description: Make a face detection game where you have to eat cheesy puffs that are moving around you
 version: 1
 listed: true
 copyedit: false
 last_tested: "2024-07-02"
 steps:
-  - title: はじめに
-  - title: プロジェクトの設定
+  - 
+    title: はじめに
+  - 
+    title: プロジェクトの設定
     completion:
-    - engaged
-  - title: チーズを移動する
-  - title: チーズを噛む
+      - engaged
+  - 
+    title: チーズを移動する
+  - 
+    title: チーズを噛む
     completion:
-    - internal
-  - title: チャレンジ
+      - internal
+  - 
+    title: チャレンジ
     challenge: true
     completion:
-    - external
+      - external

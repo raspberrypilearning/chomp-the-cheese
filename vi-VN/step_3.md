@@ -8,21 +8,21 @@
 
 Làm cho những chiếc bánh phồng phô mai của bạn di chuyển ngẫu nhiên trên màn hình.
 
---- task ---
+\--- task ---
 
 Xóa hình ảnh **mèo**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Thêm một hình ảnh mới. Bạn có thể chọn một hình ảnh có sẵn, tải lên hình ảnh hoặc thậm chí tự vẽ hình ảnh của riêng bạn! Chúng tôi đã chọn hình ảnh **Bánh phồng phô mai**.
 
 ![Menu 'Chọn một hình ảnh', với tùy chọn 'Chọn một hình' được nổi bật.](images/choose-sprite.png)
 
---- /task ---
+\--- /task ---
 
---- task --- 
+\--- task ---
 
 Thêm một số mã để làm cho hình ảnh di chuyển đến các vị trí ngẫu nhiên trên màn hình:
 
@@ -32,11 +32,11 @@ forever
 glide (1) secs to (random position v)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Kiểm tra:** Nhấp vào lá cờ màu xanh lá cây và kiểm tra xem hình ảnh của bạn có di chuyển ngẫu nhiên trên màn hình đến các địa điểm khác nhau không.
 
---- /task ---
+\--- /task ---
 

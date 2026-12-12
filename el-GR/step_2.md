@@ -8,30 +8,38 @@
 
 Αυτό το έργο χρησιμοποιεί μια ειδική πειραματική έκδοση του Scratch που ονομάζεται Scratch Lab, η οποία έχει κάποιες επιπλέον δυνατότητες.
 
---- task ---
+\--- task ---
 
-Άνοιξε το [Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}.
+Open [Scratch](https://scratch.mit.edu/){:target="_blank"}.
+
+In the bottom left corner of the screen, click on the Extensions button to add new kinds of blocks.
+
+![The Scratch website menu button for Extensions](images/extensions.png)
+
+\--- /task ---
+
+\--- task ---
 
 Κάνε κλικ στο **Face Sensing**.
 
-![Ο ιστότοπος του Scratch Lab με ένα βέλος που δείχνει την ένδειξη "Face Sensing".](images/facial-recognition.png)
+![The Scratch website with an arrow pointing to 'Face Sensing'.](images/facial-recognition.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Κάνε κλικ στο κουμπί **Try it out**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Εάν σου ζητηθεί άδεια χρήσης της κάμερας web, κάνε κλικ στο **Να επιτρέπεται κατά την επίσκεψη**.
 
 ![Ένα αναδυόμενο παράθυρο που ζητά άδεια χρήσης της κάμερας web, με ένα βέλος που δείχνει "Να επιτρέπεται κατά την επίσκεψη".](images/allow-webcam.png)
 
---- /task ---
+\--- /task ---
 
-Θα πρέπει τώρα να δεις μια έκδοση του Scratch με ειδικά μπλοκ `Face Sensing`{:class="block3extensions"}. Η εικόνα από την κάμερα σου θα εμφανιστεί επίσης στη σκηνή.
+Θα πρέπει τώρα να δεις μια έκδοση του Scratch με ειδικά μπλοκ "Face Sensing"{:class="block3extensions"}. Η εικόνα από την κάμερα σου θα εμφανιστεί επίσης στη σκηνή.
 
 ![Μια έκδοση του λογισμικού Scratch με πράσινα μπλοκ "Face Sensing".](images/scratch-special.png)

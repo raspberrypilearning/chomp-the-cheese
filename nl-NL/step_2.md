@@ -8,30 +8,38 @@
 
 Dit project maakt gebruik van een speciale experimentele versie van Scratch, genaamd Scratch Lab, die een aantal extra functies heeft.
 
---- task ---
+\--- task ---
 
-Open [Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}.
+Open [Scratch](https://scratch.mit.edu/){:target="_blank"}.
+
+In the bottom left corner of the screen, click on the Extensions button to add new kinds of blocks.
+
+![The Scratch website menu button for Extensions](images/extensions.png)
+
+\--- /task ---
+
+\--- task ---
 
 Klik op **Gezichtsdetectie**.
 
-![De website van Scratch Lab met een pijl die naar 'Gezichtsdetectie' wijst.](images/facial-recognition.png)
+![The Scratch website with an arrow pointing to 'Face Sensing'.](images/facial-recognition.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Klik op de **Probeer het uit** knop.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Als er toestemming wordt gevraagd om je webcam te gebruiken, klik dan op **Toestaan bij elk bezoek**.
 
 ![Een pop-up om toestemming te vragen om de webcam te gebruiken, met een pijl die wijst naar 'Toestaan bij elk bezoek'.](images/allow-webcam.png)
 
---- /task ---
+\--- /task ---
 
-Je zou nu een versie van Scratch moeten zien met speciale `Face Sensing`{:class="block3extensions"} (Gezichtsdetectie) blokken. De weergave van je webcam wordt ook weergegeven in het speelveld.
+Je zou nu een versie van Scratch moeten zien met speciale `Face Sensing` (Gezichtsdetectie){:class="block3extensions"} blokken. De weergave van je webcam wordt ook weergegeven in het speelveld.
 
 ![Een versie van de Scratch software met groene blokken 'Gezichtsdetectie' blokken.](images/scratch-special.png)

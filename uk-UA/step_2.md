@@ -8,29 +8,37 @@
 
 У цьому проєкті використовується спеціальна експериментальна версія Скретчу під назвою Scratch Lab («Лабораторія Скретчу»), яка має деякі додаткові функції.
 
---- task ---
+\--- task ---
 
-Відкрий [Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}.
+Open [Scratch](https://scratch.mit.edu/){:target="_blank"}.
+
+In the bottom left corner of the screen, click on the Extensions button to add new kinds of blocks.
+
+![The Scratch website menu button for Extensions](images/extensions.png)
+
+\--- /task ---
+
+\--- task ---
 
 Натисни на **Face Sensing** («Розпізнавання обличчя»).
 
-![Веб-сайт Scratch Lab зі стрілкою, що вказує на «Face Sensing» («розпізнавання обличчя»).](images/facial-recognition.png)
+![The Scratch website with an arrow pointing to 'Face Sensing'.](images/facial-recognition.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Натисни кнопку **Try it out** («Спробувати»).
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Якщо браузер запитає дозвіл на використання твоєї вебкамери, натисни **Дозволити під час відвідування сайту**.
 
 ![Спливне вікно із запитом дозволу на використання вебкамери зі стрілкою, що вказує на «Дозволити під час відвідування сайту».](images/allow-webcam.png)
 
---- /task ---
+\--- /task ---
 
 Тепер ти маєш побачити версію Скретчу зі спеціальними блоками `Face Sensing`{:class="block3extensions"} («розпізнавання обличчя»). Вид з твоєї вебкамери також буде відображатися на Сцені.
 

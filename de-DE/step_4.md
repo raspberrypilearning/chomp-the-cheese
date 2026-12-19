@@ -8,17 +8,17 @@
 
 Mache, dass die Käseflips gemampft werden, wenn sie den Mund des Spielers berühren!
 
---- task ---
+\--- task ---
 
 Füge im Code für die Figur **Cheesy Puffs** einen Baustein aus dem Blockmenü `Face Sensing`{:class="block3extensions"} hinzu, um zu erkennen, wenn die Figur einen Mund berührt:
 
 ![Ein grüner Block „Wenn diese Figur einen Mund berührt“ aus dem Blockmenü „Face Sensing“.](images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
-Füge unter dem `Face Sensing`{:class="block3extensions"}-Block einige Codeblöcke hinzu, damit die Käseflips verschwinden, wenn sie einen Mund berühren:
+Füge unter dem „Face Sensing“-Block {:class="block3extensions"} einige Codeblöcke hinzu, damit die Käseflips verschwinden, wenn sie einen Mund berühren:
 
 ```blocks3
 hide
@@ -26,11 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Klicke auf die grüne Flagge und viel Spaß beim Versuch, die Käseflips mit deinem Mund zu fangen!
 
---- /task ---
+\--- /task ---
 

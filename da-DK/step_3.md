@@ -8,21 +8,21 @@
 
 Få dine cheesy pust til at bevæge sig tilfældigt rundt på skærmen.
 
---- task ---
+\--- task ---
 
 Slet **kat** spriten.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
-Tilføj en ny sprite. Du kan vælge en eksisterende sprite, uploade et billede eller endda male din egen sprite! Vi valgte **Cheesy Puffs** sprite.
+Tilføj en ny sprite. Du kan vælge en eksisterende sprite, uploade et billede eller endda male din egen sprite! Vi valgte \*\* Cheesy Puffs\*\* sprite.
 
 !['Vælg en Sprite' menu, med 'Vælg en Sprite' valgmulighed fremhævet.](images/choose-sprite.png)
 
---- /task ---
+\--- /task ---
 
---- task --- 
+\--- task ---
 
 Tilføj noget kode for at få spriten til at flytte til tilfældige positioner rundt på skærmen:
 
@@ -32,11 +32,11 @@ forever
 glide (1) secs to (random position v)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test:** Klik på det grønne flag og tjek at din sprite bevæger sig tilfældigt rundt om skærmen til forskellige steder.
 
---- /task ---
+\--- /task ---
 

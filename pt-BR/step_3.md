@@ -8,21 +8,21 @@
 
 Faça seus salgadinhos de queijo se moverem aleatoriamente pela tela.
 
---- task ---
+\--- task ---
 
 Apague o ator **gato**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Adicione um novo ator. Você pode escolher um ator existente, enviar uma imagem, ou até mesmo pintar seu próprio ator! Nós escolhemos o ator **Salgadinhos de Queijo**.
 
 ![O menu 'Escolha um Ator', com a opção 'Escolha um Ator' destacada.](images/choose-sprite.png)
 
---- /task ---
+\--- /task ---
 
---- task --- 
+\--- task ---
 
 Adicione um código para fazer o ator se mover para posições aleatórias na tela:
 
@@ -32,11 +32,11 @@ forever
 glide (1) secs to (random position v)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Teste:** Clique na bandeira verde e verifique se seu ator se move aleatoriamente pela tela para lugares diferentes.
 
---- /task ---
+\--- /task ---
 

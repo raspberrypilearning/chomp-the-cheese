@@ -8,29 +8,37 @@
 
 Mae'r prosiect hwn yn defnyddio fersiwn arbrofol arbennig o Scratch o'r enw Scratch Lab, sydd â rhai nodweddion ychwanegol.
 
---- task ---
+\--- task ---
 
-Agor [ Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}.
+Open [Scratch](https://scratch.mit.edu/){:target="_blank"}.
+
+In the bottom left corner of the screen, click on the Extensions button to add new kinds of blocks.
+
+![The Scratch website menu button for Extensions](images/extensions.png)
+
+\--- /task ---
+
+\--- task ---
 
 Cliciwch ar **Face Sensing**.
 
-![Gwefan Scratch Lab gyda saeth yn pwyntio at 'Face Sensing'.](images/facial-recognition.png)
+![The Scratch website with an arrow pointing to 'Face Sensing'.](images/facial-recognition.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Cliciwch y botwm **Rhowch gynnig arni**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Os gofynnir i chi am ganiatâd i ddefnyddio'ch gwe-gamera, cliciwch ar **Caniatáu ar bob ymweliad**.
 
 ![ Naid yn gofyn am ganiatâd i ddefnyddio'r gwe-gamera, gyda saeth yn pwyntio at 'Caniatáu ar bob ymweliad'.](images/allow-webcam.png)
 
---- /task ---
+\--- /task ---
 
 Dylech nawr weld fersiwn o Scratch gyda blociau arbennig `Face Sensing`{:class="block3extensions"}. Bydd yr olygfa o'ch gwe-gamera hefyd yn cael ei harddangos ar y Llwyfan.
 

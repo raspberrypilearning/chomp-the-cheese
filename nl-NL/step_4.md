@@ -8,15 +8,15 @@
 
 Zorg ervoor dat de kaasbolletjes opgegeten worden als ze de mond van de speler raken!
 
---- task ---
+\--- task ---
 
 Voeg in de code voor de sprite **Cheesy Puffs** een blok toe uit het blokkenmenu `Face Sensing`{:class="block3extensions"} om te detecteren wanneer de sprite een mond aanraakt:
 
 ![Een groen 'when this sprite touches a mouth'-blok uit het 'Face Sensing'-blokkenmenu.](images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Voeg wat codeblokken toe onder het `Face Sensing`{:class="block3extensions"} blok om de chipito's te laten verdwijnen wanneer ze een mond aanraken:
 
@@ -26,10 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Klik op de groene vlag en probeer de chipito's met je mond te vangen!
 
---- /task ---
+\--- /task ---
+

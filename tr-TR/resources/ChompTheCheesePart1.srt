@@ -1,0 +1,8 @@
+1
+00:00:05,880 --> 00:00:11,680
+Scratch Lab'i açın ve 'Yüz algılama'ya tıklayın.
+
+2
+00:00:11,680 --> 00:00:18,640
+Ardından 'Dene' seçeneğine tıklayın.
+

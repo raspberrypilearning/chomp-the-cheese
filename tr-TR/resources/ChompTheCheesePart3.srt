@@ -1,0 +1,8 @@
+1
+00:00:04,731 --> 00:00:09,291
+Peynirli pufçukların ağzınıza ne zaman değdiğini algılamak için yüz algılama bloğu kullanın.
+
+2
+00:00:09,624 --> 00:00:15,000
+Bunu yaptıklarında, onları gizleyin, biraz bekleyin, ardından oyunu yeniden başlatmak için tekrar gösterin.
+

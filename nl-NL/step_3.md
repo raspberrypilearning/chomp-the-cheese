@@ -8,34 +8,35 @@
 
 Laat je chipito's willekeurig over het scherm bewegen.
 
---- task ---
+\--- task ---
 
 Verwijder de **kat** sprite.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Voeg een nieuwe sprite toe. Je kunt een bestaande sprite kiezen, een afbeelding uploaden of zelfs je eigen sprite tekenen! We hebben de **Cheesy Puffs** sprite gekozen.
 
-![Het 'Kies een Sprite' menu, met de optie 'Kies een Sprite' gemarkeerd.](images/choose-sprite.png)
+![Het 'Kies een Sprite' menu, met de optie 'Kies een Sprite' gemarkeerd.](images/kies-sprite.png)
 
---- /task ---
+\--- /task ---
 
---- task --- 
+\--- task ---
 
 Voeg wat code toe om de sprite naar willekeurige posities op het scherm te laten bewegen:
 
 ```blocks3
 when flag clicked
 forever
-glide (1) secs to (willekeurige positie v)
+glide (1) secs to (random position v)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test:** Klik op de groene vlag en controleer of je sprite willekeurig over het scherm naar verschillende plekken beweegt.
 
---- /task ---
+\--- /task ---
+

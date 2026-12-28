@@ -1,21 +1,25 @@
----
 title: Knabbel aan de kaas
 hero_image: images/banner.png
-description: Maak een gezichtsherkenningsspel waarbij je chipito's moet eten die om je heen bewegen
+description: Make a face detection game where you have to eat cheesy puffs that are moving around you
 version: 1
-listed: false
+listed: true
 copyedit: false
 last_tested: "2024-07-02"
 steps:
-  - title: Wat ga je maken
-  - title: Het project opzetten
+  - 
+    title: Wat ga je maken
+  - 
+    title: Het project opzetten
     completion:
       - engaged
-  - title: Verplaats de kaas
-  - title: Knabbel aan de kaas
+  - 
+    title: Verplaats de kaas
+  - 
+    title: Knabbel aan de kaas
     completion:
       - internal
-  - title: Uitdaging
+  - 
+    title: Uitdaging
     challenge: true
     completion:
       - external

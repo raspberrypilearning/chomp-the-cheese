@@ -8,15 +8,15 @@
 
 Gwnewch i'r pwff cawslyd gael eu cnoi pan fyddant yn cyffwrdd â cheg y chwaraewr!
 
---- task ---
+\--- task ---
 
 Yn y côd ar gyfer y corlun **Pwff Cawslyd**, ychwanegwch floc o'r ddewislen blociau `Face Sensing`{:class="block3extensions"} i ganfod pan fydd y corlun yn cyffwrdd â cheg:
 
 ![Bloc gwyrdd 'pan fydd y corlun hwn yn cyffwrdd â cheg' o'r ddewislen blociau 'Synhwyro Wyneb'.](images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Ychwanegwch rai blociau cod o dan y bloc `Synhwyro Wyneb`{:class="block3extensions"} i wneud i'r pwff cawslyd ddiflannu pan fyddant yn cyffwrdd â cheg:
 
@@ -26,10 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Cliciwch ar y faner werdd a chael hwyl yn ceisio dal y pwff cawslyd gyda'ch ceg!
 
---- /task ---
+\--- /task ---
+

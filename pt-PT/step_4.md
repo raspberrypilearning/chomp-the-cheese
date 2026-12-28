@@ -8,15 +8,15 @@
 
 Faz com que os aperitivos de queijo sejam comidos quando tocarem na boca do jogador!
 
---- task ---
+\--- task ---
 
 No código do ator **Cheesy Puffs**, adiciona um bloco do menu de blocos `Detecção de Rosto`{:class="block3extensions"} para detetar quando um ator toca numa boca:
 
 ![O bloco verde 'when this sprite touches a mouth' do menu de blocos 'Detecção de Rosto'.](images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Adiciona alguns blocos de código debaixo do bloco `Detecção de Rosto`{:class="block3extensions"} para fazer os aperitivos de queijo desaparecer quando tocarem numa boca:
 
@@ -26,10 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Clica na bandeira verde e diverte-te a tentar apanhar os aperitivos de queijo com a tua boca!
 
---- /task ---
+\--- /task ---
+

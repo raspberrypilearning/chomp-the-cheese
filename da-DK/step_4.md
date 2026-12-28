@@ -8,15 +8,15 @@
 
 Gør cheesy puffs bliver chomped når de rører spillerens munden!
 
---- task ---
+\--- task ---
 
 I koden for **Cheesy Puffs** sprite, tilføj en blok fra menuen `Ansigtssensing`{:class="block3extensions"} blokerer for at opdage, når spriten rører en munde:
 
 ![En grøn 'når denne sprite rører en mund'-blok fra 'Face Sensing' blokeringsmenuen.](images/touches-mouth.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Tilføj nogle kodeblokke under `Face Sensing`{:class="block3extensions"} blokken for at få cheesy pust til at forsvinde, når de rører ved en munde:
 
@@ -26,11 +26,11 @@ wait (1) seconds
 show
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Klik på det grønne flag og have det sjovt at forsøge at fange cheesy puffs med munden!
 
---- /task ---
+\--- /task ---
 

@@ -8,21 +8,21 @@
 
 Faz os teus aperitivos de queijo moverem-se aleatoriamente pela tela.
 
---- task ---
+\--- task ---
 
 Apaga o ator **gato**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Adiciona um novo ator. Podes escolher um ator que já existe, carregar uma imagem ou até pintar o teu próprio ator! Nós escolhemos o ator **Cheesy Puffs**.
 
 ![O menu 'Escolher um actor', com a opção de 'Escolher um actor' destacada.](images/choose-sprite.png)
 
---- /task ---
+\--- /task ---
 
---- task --- 
+\--- task ---
 
 Adiciona algum código para fazer com que o ator se movimente para posições aleatórias na tela:
 
@@ -32,10 +32,11 @@ forever
 glide (1) secs to (random position v)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Teste.** Clica na bandeira verde e verifica se o teu ator se move aleatoriamente pelo ecrã para sítios diferentes.
 
---- /task ---
+\--- /task ---
+

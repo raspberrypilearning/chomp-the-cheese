@@ -1,21 +1,25 @@
----
 title: Sgranocchia il formaggio
 hero_image: images/banner.png
-description: Crea un gioco di riconoscimento facciale in cui devi mangiare puff al formaggio che si muovono intorno a te
+description: Make a face detection game where you have to eat cheesy puffs that are moving around you
 version: 1
-listed: false
+listed: true
 copyedit: false
 last_tested: "2024-07-02"
 steps:
-  - title: Cosa creerai
-  - title: Imposta il progetto
+  - 
+    title: Cosa creerai
+  - 
+    title: Imposta il progetto
     completion:
       - engaged
-  - title: Sposta il formaggio
-  - title: Sgranocchia il formaggio
+  - 
+    title: Sposta il formaggio
+  - 
+    title: Sgranocchia il formaggio
     completion:
       - internal
-  - title: Sfida
+  - 
+    title: Sfida
     challenge: true
     completion:
       - external

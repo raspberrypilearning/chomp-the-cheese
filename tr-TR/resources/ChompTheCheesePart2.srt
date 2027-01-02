@@ -1,0 +1,17 @@
+1
+00:00:04,760 --> 00:00:09,120
+Kediyi silin ve kendi karakterinizi ekleyin.
+
+2
+00:00:09,120 --> 00:00:11,920
+Biz peynirli pufçukları seçtik!
+
+3
+00:00:11,920 --> 00:00:19,760
+Kod bloklarını sürükleyerek peynirli pufçukların  
+ekranda rastgele hareket etmesini sağlayın.
+
+4
+00:00:19,760 --> 00:00:26,600
+Yeşil bayrağa basın ve onların gidişini izleyin.
+

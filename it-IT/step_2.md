@@ -8,29 +8,37 @@
 
 Questo progetto utilizza una versione sperimentale speciale di Scratch chiamata Scratch Lab, dotata di alcune funzionalità aggiuntive.
 
---- task ---
+\--- task ---
 
-Apri [Scratch Lab](https://lab.scratch.mit.edu/){:target="_blank"}.
+Open [Scratch](https://scratch.mit.edu/){:target="_blank"}.
+
+In the bottom left corner of the screen, click on the Extensions button to add new kinds of blocks.
+
+![The Scratch website menu button for Extensions](images/extensions.png)
+
+\--- /task ---
+
+\--- task ---
 
 Fai clic su **Face Sensing**.
 
-![Il sito web di Scratch Lab con una freccia che punta all'opzione "Face Sensing".](images/facial-recognition.png)
+![The Scratch website with an arrow pointing to 'Face Sensing'.](images/facial-recognition.png)
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Fai clic sul pulsante **Try it out**.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Se ti viene chiesto il permesso di utilizzare la webcam, clicca su **Consenti durante la visita al sito**.
 
 ![Una finestra pop-up che chiede il permesso di utilizzare la webcam, con una freccia che punta a "Consenti durante la visita al sito".](images/allow-webcam.png)
 
---- /task ---
+\--- /task ---
 
 Ora dovresti vedere una versione di Scratch con i blocchi speciali `Face Sensing`{:class="block3extensions"}. La visuale della tua webcam verrà mostrata anche sullo stage.
 
